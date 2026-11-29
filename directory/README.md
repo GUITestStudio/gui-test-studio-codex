@@ -17,7 +17,8 @@ from a terminal or a CI/CD pipeline, and open in GUI Test Studio to edit it visu
 - **Report and ship it**: a bug report as a PDF, a workbook or a Jira issue (only once you agree), a runner test for a CI
   machine, and the command and pipeline piece for GitLab, Azure DevOps, Jenkins, TeamCity or GitHub Actions.
 - **Web apps on every browser and device**: Chrome, Edge and Firefox, phones, tablets and desktop sizes.
-- **From a Figma design**: a test made from a design exported with GUI Test Studio's Figma plugin.
+- **From a Figma design**: a test made from a design exported with GUI Test Studio's Figma plugin, then the clicks
+  and typing a user does on each screen, added by asking Codex.
 
 ## Requirements
 
@@ -67,4 +68,4 @@ Nothing is sent anywhere else.
 
 ## Licence
 
-Proprietary. Copyright (c) 2026 GUI Test Studio SARL. All rights reserved. See [LICENSE](LICENSE).
+Proprietary. Copyright (c) 2026 GUI Test Studio. All rights reserved. See [LICENSE](LICENSE).
